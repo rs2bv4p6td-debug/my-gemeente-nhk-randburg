@@ -1,4 +1,4 @@
-MY GEMEENTE – NHK RANDBURG | Weergawe 1
+MY GEMEENTE – NHK RANDBURG | Weergawe 1.1
 =======================================
 
 INSTALLASIE (iMac na iPad)
@@ -8,8 +8,8 @@ INSTALLASIE (iMac na iPad)
    Geen databasis, bouproses, npm install of bedienerkode is nodig nie.
 2. Open die gepubliseerde HTTPS-skakel in Safari op jou iPad. Gebruik deel > Voeg
    by tuisskerm. Wag vir die eerste bladsy om volledig te laai aanlyn.
-3. Open die tuisskerm-app. Skep 'n sterk, unieke wagwoord (minstens 8 karakters;
-   'n langer wagfrase is veel beter). Skryf dit op 'n veilige plek neer.
+3. Open die tuisskerm-app. Die register maak direk oop. Indien jy weergawe 1
+   opdateer, gebruik die ou wagwoord eenmalig om jou bestaande register te migreer.
 4. Kies Invoer & rugsteun > Voer C1DX in. Kies die oorspronklike Winkerk-lêer
    in jou Files/Lêers-app. Kontroleer die opsomming en bevestig.
 5. Toets die app vanlyn en skep 'n geënkripteerde .mgbackup-rugsteun.
@@ -29,8 +29,8 @@ FUNKSIES
 - Lidmaatkaarte, gunstelinge, kontakveld-wysigings met geel merk en wysigingslys.
 - Pastorale notas, besoekstatus, opvolg, mylpale, eie pastorale kategorieë.
 - Verjaarsdae (vandag/maand), statistiek, CSV, druk/stoor PDF.
-- Outomatiese sluiting ná vyf minute, AES-GCM-geënkripteerde plaaslike register
-  met PBKDF2-wagwoordafleiding; geënkripteerde rugsteun en herstel.
+- Geen app-wagwoord of outomatiese sluiting nie. Plaaslike register word nie
+  afsonderlik met ’n wagwoord geënkripteer nie. AES-GCM/PBKDF2-rugsteun bly beskikbaar.
 
 HERINVOER
 Invoer vergelyk oorspronklike van, noemnaam en geboortedatum. Duplikate met
@@ -48,7 +48,8 @@ blaaier gelees, nie opgelaai nie. Die app het geen bediener vir gemeentelike dat
 nie. Dit sinkroniseer nie toestelle outomaties nie. Data op elke webwerf-adres,
 blaaier of tuisskerm-installasie kan afsonderlik wees. Gebruik rugsteun/herstel
 om data oor te dra. Verwydering van webwerfdata of die app kan jou plaaslike
-kopie uitvee; hou gereelde rugsteun. Dit is nie 'n professionele sekuriteitsoudit
+kopie uitvee; hou gereelde rugsteun. Die iPad se toestelbeskerming is noodsaaklik: enigeen met toegang tot ’n ontsluite
+toestel kan die register lees. Gebruik ’n sterk toegangskode. Dit is nie 'n professionele sekuriteitsoudit
 of 'n vervanging vir toestelbeskerming nie. CSV en PDF-uitvoer is ongeënkripteer.
 Beperk sensitiewe notas en deel dit nie publiek nie.
 Op die eerste gebruik moet die webwerf aanlyn wees. Safari se bergings- en
