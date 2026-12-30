@@ -1,0 +1,56 @@
+MY GEMEENTE – NHK RANDBURG | Weergawe 1
+=======================================
+
+INSTALLASIE (iMac na iPad)
+1. Pak die ZIP uit. Publiseer die uitgepakte lêers as 'n statiese webwerf op
+   jou bestaande HTTPS-gasheer (byvoorbeeld jou GitHub Pages/Netlify-proses).
+   Die index.html moet in die wortel van die gepubliseerde gids wees.
+   Geen databasis, bouproses, npm install of bedienerkode is nodig nie.
+2. Open die gepubliseerde HTTPS-skakel in Safari op jou iPad. Gebruik deel > Voeg
+   by tuisskerm. Wag vir die eerste bladsy om volledig te laai aanlyn.
+3. Open die tuisskerm-app. Skep 'n sterk, unieke wagwoord (minstens 8 karakters;
+   'n langer wagfrase is veel beter). Skryf dit op 'n veilige plek neer.
+4. Kies Invoer & rugsteun > Voer C1DX in. Kies die oorspronklike Winkerk-lêer
+   in jou Files/Lêers-app. Kontroleer die opsomming en bevestig.
+5. Toets die app vanlyn en skep 'n geënkripteerde .mgbackup-rugsteun.
+   Hou dié rugsteun en jou wagwoord op veilige, afsonderlike plekke.
+
+LOKALE TOETS OP DIE IMAC
+Moenie index.html direk met file:// oopmaak nie. Die veilige berging vereis
+HTTPS of localhost. As Python 3 beskikbaar is, open Terminal in die uitgepakte
+gids en tik: python3 -m http.server 8765
+Blaai na http://localhost:8765. Hierdie plaaslike toets is 'n aparte register;
+dit sal nie outomaties op die iPad verskyn nie.
+
+FUNKSIES
+- Direkte C1DX-invoer, 10 velde, soek en sorteer, presiese ouderdom en reekse.
+- Wyke, voorlopige huishoudings volgens adres en handmatige huishoudingbenaming.
+- Veelvuldige keuses, gestoorde keuselyste, groepe en individuele rolle.
+- Lidmaatkaarte, gunstelinge, kontakveld-wysigings met geel merk en wysigingslys.
+- Pastorale notas, besoekstatus, opvolg, mylpale, eie pastorale kategorieë.
+- Verjaarsdae (vandag/maand), statistiek, CSV, druk/stoor PDF.
+- Outomatiese sluiting ná vyf minute, AES-GCM-geënkripteerde plaaslike register
+  met PBKDF2-wagwoordafleiding; geënkripteerde rugsteun en herstel.
+
+HERINVOER
+Invoer vergelyk oorspronklike van, noemnaam en geboortedatum. Duplikate met
+bestaande profiele vra handmatige bevestiging. Afwesige profiele word geargiveer,
+nie uitgevee nie. Nuwe name word bygevoeg; notas, groepe en plaaslike wysigings
+bly aan bestaande profiele gekoppel. Naam/geboortedatum-veranderings kan soos
+nuwe/afwesige profiele lyk; moenie dit as definitiewe intrek/vertrek beskou nie.
+Winkerk is steeds die amptelike bron. Geel wysigings word behou totdat 'n
+latere invoer die waarde bevat; bevestiging kan ook handmatig gemerk word.
+Huishoudings volgens straatadres is slegs voorlopige groeperings.
+
+PRIVAATHEID EN BEPERKINGS
+Geen werklike gemeentelike data is in hierdie pakket nie. Lêers word in die
+blaaier gelees, nie opgelaai nie. Die app het geen bediener vir gemeentelike data
+nie. Dit sinkroniseer nie toestelle outomaties nie. Data op elke webwerf-adres,
+blaaier of tuisskerm-installasie kan afsonderlik wees. Gebruik rugsteun/herstel
+om data oor te dra. Verwydering van webwerfdata of die app kan jou plaaslike
+kopie uitvee; hou gereelde rugsteun. Dit is nie 'n professionele sekuriteitsoudit
+of 'n vervanging vir toestelbeskerming nie. CSV en PDF-uitvoer is ongeënkripteer.
+Beperk sensitiewe notas en deel dit nie publiek nie.
+Op die eerste gebruik moet die webwerf aanlyn wees. Safari se bergings- en
+vanlyn-gedrag moet op jou werklike iPad getoets word voordat jy daarop staatmaak.
+Die invoeralgoritme is op jou werklike lêer getoets: 379 rye, 27 wyke.
