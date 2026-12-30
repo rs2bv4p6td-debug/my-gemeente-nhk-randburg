@@ -1,4 +1,4 @@
-MY GEMEENTE – NHK RANDBURG | Weergawe 1.1
+MY GEMEENTE – NHK RANDBURG | Weergawe 1.2
 =======================================
 
 INSTALLASIE (iMac na iPad)
@@ -55,3 +55,10 @@ Beperk sensitiewe notas en deel dit nie publiek nie.
 Op die eerste gebruik moet die webwerf aanlyn wees. Safari se bergings- en
 vanlyn-gedrag moet op jou werklike iPad getoets word voordat jy daarop staatmaak.
 Die invoeralgoritme is op jou werklike lêer getoets: 379 rye, 27 wyke.
+
+WEERGAWE 1.2
+- Gebruik + Nuwe lidmaat onder Oorsig of Lidmate. Gouemerking wys dat die
+  profiel nog nie aan Winkerk gekoppel is nie. Filter onder Register: Nuwe (handmatig).
+- Datawysigings bevat ’n aparte lys en CSV-uitvoer van nuwe lidmate vir Winkerk.
+- Herinvoer behou ongekoppelde plaaslike lidmate. Bevestig moontlike
+  ooreenstemmings uitdruklik; ID, groepe en pastorale notas bly aan die profiel.
